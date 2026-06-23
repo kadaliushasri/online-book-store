@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.home {
+  height: 100vh;
+  background: linear-gradient(to right, #1f1c2c, #928dab);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.home h1 {
+  color: white;
+  font-size: 65px;
+}
+
+.home p {
+  font-size: 24px;
+}
+
+.home button {
+  padding: 15px 35px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  background: gold;
+  cursor: pointer;
+}
